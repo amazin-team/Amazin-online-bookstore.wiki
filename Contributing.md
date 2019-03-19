@@ -1,0 +1,1 @@
+Commit messages should be [angular-styled](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#-commit-message-guidelines).
