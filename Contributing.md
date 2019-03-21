@@ -4,7 +4,7 @@
 3. Install PostgreSQL
 4. Start up the PostgreSQL database server
    * MacOS/Unix: `pg_ctl -D /usr/local/var/postgres start` and to later stop it use `pg_ctl -D /usr/local/var/postgres stop`
-   * Windows: from an admin command prompt window type `net start postgresql-x64-11` and to later stop it use `net stop postgresql-x64-11`
+   * Windows: `net start postgresql-x64-11` and to later stop it use `net stop postgresql-x64-11`
 5. Create/initialize database so Spring app can connect to it
    * MacOS/Unix: `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
    * Windows: `cd C:\Program Files\PostgreSQL\11\bin>` then `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
