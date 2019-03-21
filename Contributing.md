@@ -3,9 +3,11 @@
 2. Import the Amazin project into IntelliJ Ultimate IDEA
 3. Install PostgreSQL
 4. Start up the PostgreSQL database server
-   * `pg_ctl -D /usr/local/var/postgres start` and to later stop it use `pg_ctl -D /usr/local/var/postgres stop`
+   * MacOS/Unix: `pg_ctl -D /usr/local/var/postgres start` and to later stop it use `pg_ctl -D /usr/local/var/postgres stop`
+   * Windows: from an admin command prompt window type `net start postgresql-x64-11` and to later stop it use `net stop postgresql-x64-11`
 5. Create/initialize database so Spring app can connect to it
-   * `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
+   * MacOS/Unix: `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
+   * Windows: `cd C:\Program Files\PostgreSQL\11\bin>` then `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
 6. Update environment properties to tell Spring app where to find database and how to connect to it in _application.properties_ file
    * `spring.datasource.url=jdbc:postgresql://localhost:5432/springbootdb`
    * `spring.datasource.username=<username>`
