@@ -7,7 +7,7 @@
 5. Create/initialize database so Spring app can connect to it
    * `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
 6. Update environment properties to tell Spring app where to find database and how to connect to it in _application.properties_ file
-   * `spring.datasource.url= jdbc:postgresql://localhost:5432/springbootdb`
+   * `spring.datasource.url=jdbc:postgresql://localhost:5432/springbootdb`
    * `spring.datasource.username=<username>`
    * `spring.datasource.password=<username>@<password>`
 # Running Locally
