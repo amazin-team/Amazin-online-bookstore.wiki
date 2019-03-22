@@ -4,14 +4,14 @@
 3. Install PostgreSQL
 4. Start up the PostgreSQL database server
    * MacOS/Unix: `pg_ctl -D /usr/local/var/postgres start` and to later stop it use `pg_ctl -D /usr/local/var/postgres stop`
-   * Windows: `net start postgresql-x64-11` and to later stop it use `net stop postgresql-x64-11`
+   * Windows: From an admin cmd window type `net start postgresql-x64-11` and to later stop it use `net stop postgresql-x64-11`
 5. Create/initialize database so Spring app can connect to it
    * MacOS/Unix: `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
-   * Windows: `cd C:\Program Files\PostgreSQL\11\bin>` then `createdb -h localhost -p 5432 -U <username> springbootdb <password>`
+   * Windows: `cd C:\Program Files\PostgreSQL\11\bin>` then `psql -U postgres`, type your postgres password from the postgres installation, then `CREATE DATABASE springbootdb; CREATE USER <username> WITH ENCRYPTED PASSWORD '<password>'; GRANT ALL PRIVILEGES ON DATABASE springbootdb TO <username>;`
 6. Update environment properties to tell Spring app where to find database and how to connect to it in _application.properties_ file
    * `spring.datasource.url=jdbc:postgresql://localhost:5432/springbootdb`
    * `spring.datasource.username=<username>`
-   * `spring.datasource.password=<username>@<password>`
+   * `spring.datasource.password=<password>`
 # Running Locally
 1. In IntelliJ, run src/main/java/amazin/Application.java
 # Commits
