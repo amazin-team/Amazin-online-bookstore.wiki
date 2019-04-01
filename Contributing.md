@@ -12,8 +12,9 @@
    * `spring.datasource.url=jdbc:postgresql://localhost:5432/springbootdb`
    * `spring.datasource.username=<username>`
    * `spring.datasource.password=<password>`
-7. Install the following linter for IntelliJ:
+7. Install the following linters for IntelliJ:
 ![michelemelluso.code-beautifier](https://user-images.githubusercontent.com/43054535/55284295-38200100-5363-11e9-86d2-c75e3d6838ed.png)
+![java-redhat-linter](https://user-images.githubusercontent.com/5737382/55300810-68b97680-5407-11e9-8ed0-03dc9d53aa12.png)
 # Running Locally
 1. In IntelliJ, run src/main/java/amazin/Application.java
 # Commits
